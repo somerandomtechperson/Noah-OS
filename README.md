@@ -1,4 +1,5 @@
-[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/)
+[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/somerandomtechperson/Noah-OS/total)
+
 
 # NoahOS
 
