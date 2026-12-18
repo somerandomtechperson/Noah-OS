@@ -68,6 +68,11 @@ The project is currently in development. More testing, improvements, and documen
 - [KDE Plasma](https://kde.org/plasma-desktop/)
 - [Archiso](https://wiki.archlinux.org/title/Archiso)
 
+## NoahOS references
+
+Linux Social: https://www.linuxsocial.com/2026/11/noahos-modern-arch-linux-based-desktop.html
+Linux Hub: https://www.youtube.com/watch?v=Yl5mVlQuqm0
+
 ## Contributing
 
 Contributions, suggestions, and bug reports are welcome!
