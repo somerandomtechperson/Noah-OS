@@ -1,4 +1,5 @@
-# NoahOS
+# NoahOS   [![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/)
+
 
 **A custom Arch Linux-based distribution built around KDE Plasma.**
 
