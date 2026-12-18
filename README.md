@@ -1,4 +1,4 @@
-v[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/)
+[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/)
 
 # NoahOS
 
