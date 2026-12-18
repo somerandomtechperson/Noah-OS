@@ -76,9 +76,10 @@ The project is currently in development. More testing, improvements, and documen
 
 ## NoahOS references
 
-Linux Social: https://www.linuxsocial.com/2026/11/noahos-modern-arch-linux-based-desktop.html
-Linux Hub: https://www.youtube.com/watch?v=Yl5mVlQuqm0
-LinuxLinks: https://www.linuxlinks.com/noahos-arch-based-linux-distribution/
+- Linux Social: https://www.linuxsocial.com/2026/11/noahos-modern-arch-linux-based-desktop.html
+- Linux Hub: https://www.youtube.com/watch?v=Yl5mVlQuqm0
+- LinuxLinks: https://www.linuxlinks.com/noahos-arch-based-linux-distribution/
+- Frederic Bezies' Weblog: https://blog.fredericbezies-ep.fr/2026/11/13/en-vrac-de-fin-de-semaine-385/
 
 ## Contributing
 
