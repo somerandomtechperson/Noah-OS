@@ -1,4 +1,6 @@
-# NoahOS                        [![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/)
+v[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/)
+
+# NoahOS
 
 
 **A custom Arch Linux-based distribution built around KDE Plasma.**
@@ -73,6 +75,7 @@ The project is currently in development. More testing, improvements, and documen
 
 Linux Social: https://www.linuxsocial.com/2026/11/noahos-modern-arch-linux-based-desktop.html
 Linux Hub: https://www.youtube.com/watch?v=Yl5mVlQuqm0
+LinuxLinks: https://www.linuxlinks.com/noahos-arch-based-linux-distribution/
 
 ## Contributing
 
