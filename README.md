@@ -2,7 +2,6 @@
 
 
 
-
 # NoahOS
 
 
@@ -77,9 +76,19 @@ The project is currently in development. More testing, improvements, and documen
 ## NoahOS references
 
 - Linux Social: https://www.linuxsocial.com/2026/11/noahos-modern-arch-linux-based-desktop.html
-- Linux Hub: https://www.youtube.com/watch?v=Yl5mVlQuqm0
+- LinuxHub: https://www.youtube.com/watch?v=Yl5mVlQuqm0
 - LinuxLinks: https://www.linuxlinks.com/noahos-arch-based-linux-distribution/
+- LinuxLinks Active Linux Distributions: https://www.linuxlinks.com/active-linux-distributions/
+- Tux Machines: https://news.tuxmachines.org/n/2026/12/19/NoahOS_Arch_based_Linux_distribution.shtml
 - Frederic Bezies' Weblog: https://blog.fredericbezies-ep.fr/2026/11/13/en-vrac-de-fin-de-semaine-385/
+- GitHub CustomOS topic: https://github.com/topics/customos
+
+### Additional mentions and roundups
+
+- Tux Machines (December 19 roundup): https://news.tuxmachines.org/n/2026/12/19/today_s_leftovers.shtml
+- Tux Machines (December 20 roundup): https://news.tuxmachines.org/n/2026/12/20/Today_in_Techrights.shtml
+- Tux Machines (December 21 roundup): https://news.tuxmachines.org/n/2026/12/21/Today_in_Techrights.shtml
+- Techrights (December 20 roundup): https://techrights.org/n/2026/12/20/Over_at_Tux_Machines.shtml
 
 ## Contributing
 
