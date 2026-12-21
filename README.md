@@ -1,4 +1,4 @@
-[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/noahos-arch-based-linux-distribution/) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/somerandomtechperson/Noah-OS/total) ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/somerandomtechperson/Noah-OS) ![GitHub License](https://img.shields.io/github/license/somerandomtechperson/Noah-OS) ![Visitors](https://api.visitorbadge.io/api/visitors?path=somerandomtechperson%2FNoah-OS&label=Views&countColor=%231a7f52)
+[![Featured on LinuxLinks](https://www.linuxlinks.com/badges/linuxlinks-badge-white.png)](https://www.linuxlinks.com/noahos-arch-based-linux-distribution/) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/somerandomtechperson/Noah-OS/total) ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/somerandomtechperson/Noah-OS) ![GitHub License](https://img.shields.io/github/license/somerandomtechperson/Noah-OS) 
 
 
 
